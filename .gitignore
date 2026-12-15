@@ -1,8 +1,14 @@
-node_modules
-.next
-out
-.env*
-!.env.example
-.vercel
+.env
+.env.*.local
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
 .DS_Store
-*.log
+Thumbs.db
+# Generated local vector index and extraction cache
+data/faiss_index/*.faiss
+data/faiss_index/*.pkl
+data/extracted_text/*.json

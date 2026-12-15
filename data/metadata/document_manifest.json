@@ -1,0 +1,27 @@
+{
+  "NIOS_Indian_Culture_and_Heritage.pdf": {
+    "doc_id": "nios_indian_culture_and_heritage",
+    "title": "Indian Culture and Heritage",
+    "category": "history",
+    "publisher": "National Institute of Open Schooling (NIOS)",
+    "url": "https://nios.ac.in/"
+  },
+  "[NIOS] Indian Culture and Heritage.pdf": {
+    "category": "history",
+    "title": "[NIOS] Indian Culture and Heritage",
+    "publisher": "User-provided PDF",
+    "url": "",
+    "doc_id": "history_[NIOS] Indian Culture and Heritage",
+    "sha256": "dc309e4e470856036c7d0fb8ff42c6af7b6d853cc86794a9f407456bb9af28be",
+    "filename": "[NIOS] Indian Culture and Heritage.pdf"
+  },
+  "South_Indian_Festivals_Complete_RAG_Guide.pdf": {
+    "category": "other",
+    "title": "South_Indian_Festivals_Complete_RAG_Guide",
+    "publisher": "User-provided PDF",
+    "url": "",
+    "doc_id": "other_South_Indian_Festivals_Complete_RAG_Guide",
+    "sha256": "a73990800987a167f1d22480c1a9a70dd2e2a7a8f527da158103a4cae2060f50",
+    "filename": "South_Indian_Festivals_Complete_RAG_Guide.pdf"
+  }
+}
